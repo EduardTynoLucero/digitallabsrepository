@@ -1,0 +1,160 @@
+.detalle-incidencia {
+  max-width: 1200px;
+}
+
+.detalle-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.detalle-header h1 {
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.detalle-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.detalle-principal h2,
+.detalle-acciones h2,
+.historial-section h2 {
+  font-size: 20px;
+  margin-bottom: 24px;
+  color: var(--primary);
+}
+
+.detalle-campo {
+  margin-bottom: 20px;
+}
+
+.detalle-campo label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.detalle-campo p {
+  font-size: 16px;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.con-icono {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.detalle-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.foto-evidencia {
+  margin-top: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid var(--border);
+}
+
+.foto-evidencia img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.historial-section {
+  margin-top: 24px;
+}
+
+.empty-historial {
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 40px;
+}
+
+.historial-lista {
+  position: relative;
+}
+
+.historial-lista::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background-color: var(--border);
+}
+
+.historial-item {
+  position: relative;
+  display: flex;
+  gap: 20px;
+  padding-bottom: 24px;
+}
+
+.historial-punto {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  border: 3px solid var(--bg-primary);
+  flex-shrink: 0;
+  margin-top: 4px;
+  z-index: 1;
+}
+
+.historial-contenido {
+  flex: 1;
+}
+
+.historial-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.historial-fecha {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+.historial-accion {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.historial-descripcion {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 968px) {
+  .detalle-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle-row {
+    grid-template-columns: 1fr;
+  }
+
+  .detalle-header h1 {
+    font-size: 24px;
+  }
+}
